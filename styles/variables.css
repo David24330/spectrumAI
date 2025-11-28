@@ -1,0 +1,20 @@
+:root {
+  /* Couleurs */
+  --color-background: #161C2A;      /* couleur page */
+  --color-arch: #2D4160;            /* couleur arc */
+  --color-text: #FFFFFF;
+  --color-input-bg: rgba(45, 65, 96, 0.5); /* arc transparent sur input */
+  --color-input-border: rgba(255, 255, 255, 0.3);
+  --color-accent: #4285F4;
+
+  /* Espacements */
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 32px;
+
+  /* Typographie */
+  --font-primary: 'Inter', sans-serif;
+  --font-size-title: 36px;
+  --font-size-subtitle: 20px;
+  --font-size-input: 16px;
+}

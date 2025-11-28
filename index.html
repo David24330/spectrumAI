@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="SpectrumAI vous aide à poser vos questions et obtenir des réponses intelligentes rapidement. Chat interactif avec historique et partage de fichiers.">
+  <title>SpectrumAI</title>
+
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- BOUTON HISTORIQUE (toujours visible) -->
+  <button class="history-btn">
+    <span class="history-icon">⟲</span>
+  </button>
+
+  <!-- SIDEBAR HISTORIQUE -->
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <h2>Votre historique de conversation</h2>
+
+    <button class="new-convo-btn-sidebar">
+      + Nouvelle conversation
+    </button>
+
+    <!-- LIGNE SÉPARATRICE -->
+    <hr class="sidebar-separator">
+
+    <div class="month">Ce mois</div>
+
+    <div class="history-list">
+      <button class="history-item">Conversation Exemple</button>
+    </div>
+  </aside>
+
+  <!-- PAGE DE CONVERSATION (cachée au départ) -->
+  <section class="chat-page hidden">
+    <div class="chat-messages">
+
+      <div class="chat-item user">
+        <img src="Exemple.png" class="chat-img">
+        <p>Je suis daltonien Rouge/Vert...</p>
+      </div>
+
+      <div class="chat-item assistant">
+        <img src="Exemple_corrigee.jpg" class="chat-img">
+        <p>Voici votre miniature adaptée...</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PAGE D'ACCUEIL -->
+  <main class="home-container">
+
+    <!-- ARCHE -->
+    <div class="arch-container">
+      <img src="Arc.png" alt="" class="arch-image">
+    </div>
+
+    <!-- LOGO + TITRES -->
+    <div class="home-header">
+      <img src="SpectrumAI.png" alt="" class="logo">
+      <h1 class="home-title">SpectrumAI</h1>
+      <p class="home-subtitle">Comment je peux vous aider ?</p>
+    </div>
+
+    <!-- INPUT + BOUTON FICHIER -->
+    <form class="home-input-form">
+      <div class="input-wrapper">
+
+        <label for="file-input" class="file-btn">
+          <span class="plus">+</span> <div>Joindre un fichier </div>
+        </label>
+
+        <input type="file" id="file-input" class="real-file-input">
+
+        <input 
+          type="text"
+          placeholder="Que souhaitez-vous savoir ?"
+          class="query-input"
+        >
+
+      </div>
+    </form>
+
+  </main>
+
+</body>
+
+</html>
